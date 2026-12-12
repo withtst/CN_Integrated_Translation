@@ -270,5 +270,20 @@
  "ContextMenu_dessectall": "全部分解",
  "ContextMenu_dessectcorpse": "分解尸体",
  "ContextMenu_dessectone": "分解一个",
- "ContextMenu_nodessectcorpse": "分解（需要刀具）"
+ "ContextMenu_nodessectcorpse": "分解（需要刀具）",
+ "ContextMenu_EvolvedRecipe_VFX_Bowl_Grits": "玉米糊",
+ "ContextMenu_EvolvedRecipe_VFX_PotForged_ChowderClear": "清汤杂烩",
+ "ContextMenu_EvolvedRecipe_VFX_PotForged_ChowderCream": "奶油杂烩浓汤",
+ "ContextMenu_EvolvedRecipe_VFX_PotForged_ChowderTomato": "番茄杂烩浓汤",
+ "ContextMenu_EvolvedRecipe_VFX_PotForged_FishStock": "鱼高汤",
+ "ContextMenu_EvolvedRecipe_VFX_Pot_ChowderClear": "清汤杂烩",
+ "ContextMenu_EvolvedRecipe_VFX_Pot_ChowderCream": "奶油杂烩浓汤",
+ "ContextMenu_EvolvedRecipe_VFX_Pot_ChowderTomato": "番茄杂烩浓汤",
+ "ContextMenu_EvolvedRecipe_VFX_Pot_FishStock": "鱼高汤",
+ "ContextMenu_EvolvedRecipe_VFX_RoastingPan_Cobbler": "水果烤派",
+ "ContextMenu_EvolvedRecipe_VFX_SaucepanCopper_Grits": "玉米糊",
+ "ContextMenu_EvolvedRecipe_VFX_Saucepan_Grits": "玉米糊",
+ "ContextMenu_LGEP_LiquidPart": "%1：%2 升",
+ "ContextMenu_WaterToMax": "浇满水",
+ "ContextMenu_ZeroWater": "清空水量"
 }
