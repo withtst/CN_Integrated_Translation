@@ -227,8 +227,8 @@
  "ContextMenu_EvolvedRecipe_VFX_YellowCake": "黄色蛋糕",
  "ContextMenu_EvolvedRecipe_VFX_YogurtHomemade": "酸奶",
  "ContextMenu_FoodType_Pasta": "意大利面",
- "ContextMenu_LGEP_InSupply": "已接入供水",
- "ContextMenu_LGEP_InSupply_tooltip": "该区域已接入供水。",
+ "ContextMenu_LGEP_InSupply": "属于 %1 供应",
+ "ContextMenu_LGEP_InSupply_tooltip": "水桶会跟着里面装的东西一起算，所以这个已经不在纯水龙头那边了。倒空它就会回来。",
  "ContextMenu_LGEP_NoSupplyEmpty": "补给已空",
  "ContextMenu_LGEP_ShowPipedArea": "显示管道区域",
  "ContextMenu_LGEP_ShowPipedArea_tooltip": "高亮显示已铺设管道的区域。",
@@ -285,5 +285,6 @@
  "ContextMenu_EvolvedRecipe_VFX_Saucepan_Grits": "玉米糊",
  "ContextMenu_LGEP_LiquidPart": "%1：%2 升",
  "ContextMenu_WaterToMax": "浇满水",
- "ContextMenu_ZeroWater": "清空水量"
+ "ContextMenu_ZeroWater": "清空水量",
+ "ContextMenu_ZMW_ShowOff": "炫耀"
 }

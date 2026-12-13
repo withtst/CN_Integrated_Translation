@@ -117,5 +117,11 @@
  "Tooltip_item_runflats": "通用军用轮胎，永不爆胎，但状况低时会失去抓地力。",
  "Tooltip_weapon_Crit": "暴击",
  "Tooltip_weapon_LowLightBonus": "低光加成",
- "Tooltip_weapon_ModifyWeapon": "武器改装"
+ "Tooltip_weapon_ModifyWeapon": "武器改装",
+ "Tooltip_ZMW_ArdensSpear": "雅顿女王的王室长矛。永不磨损，比其余武器更耐用，但无法修理。一旦损坏便永久消失。极其稀有。",
+ "Tooltip_ZMW_DawniesKatana": "道妮的武士刀。永不磨损，比其余武器更耐用，但无法修理。一旦损坏便永久消失。极其稀有。",
+ "Tooltip_ZMW_DawniesSaya": "道妮的黑漆刀鞘。背在背上，可在专属槽位中携带道妮的武士刀。",
+ "Tooltip_ZMW_NikkisAxe": "妮基的消防斧。无需磨刃，比其余武器更耐用，但无法修理。一旦损坏便永久消失。极其稀有。",
+ "Tooltip_ZMW_NinsPickaxe": "宁宁自己的镐。无需磨刃，比其余武器更耐用，但无法修理。一旦损坏便永久消失。极其稀有。",
+ "Tooltip_ZMW_SoupremeLadle01": "SoUP 社区展示 2026。感谢你向世界展示 SoUP 是什么。"
 }
