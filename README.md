@@ -1,6 +1,8 @@
 # [B42] 集成汉化补全
 
-Project Zomboid B42 集成简体中文翻译模组，版本 1.1.4，面向原版及其他模组中的相关文本。本次覆盖审计基于本机当前模组清单和 Project Zomboid 42.22.2（revision `3d39148846`）；其他版本与模组组合以实际情况为准。
+Project Zomboid B42 集成简体中文翻译模组，版本 1.1.5，面向原版及其他模组中的相关文本。本次覆盖审计基于本机当前模组清单和 Project Zomboid 42.22.2（revision `3d39148846`）；其他版本与模组组合以实际情况为准。
+
+1.1.5 继续全量重审：把 800 余条旧译文里的半角标点与括号统一为中文全角，修正 Escape from Kentucky 商人交易界面“购买/出售”方向颠倒的问题，补全 LGExtendedPlumbing 的管路图例与提示、Fletcher 各类炸弹箭说明、ModernStatus 指示器提示框，并采用各模组自带的更准确中文名（Exotic Dancer、More Traits、Viewpoint 按键绑定等）。同时翻译了若干车辆模组遗留的英文占位部件名。
 
 1.1.4 补齐此前未翻译的模组设置界面，并开始分批重审旧译文：Bridge 同伴设置窗口、FemMoveStyles、Exotic Dancer、Floor Attack Highlight Fix、More Traits、Spear Animation、Sandbox Settings、Drag And Drop、PGIntimacy（设置面板与沙盒页）以及 Cye's Push Doors 的总反馈开关。同时修正 7 处会让游戏格式化器报错的裸 `%`、2 处术语不一致，并重写了相关生硬措辞。
 

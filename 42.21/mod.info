@@ -1,10 +1,10 @@
 name=[B42] 集成汉化补全
 id=CN_Integrated_Translation
-description=为原版与其他模组补充简体中文翻译，涵盖 Stay With Me/Bridge 同伴设置、Zombita 近战武器、可见物品存储、DIY 装备、Vanilla Foods Expanded、Layer by Layer 等，并持续修正旧译文的格式与措辞。建议排序在所有模组与汉化包之后。
+description=为原版与其他模组补充简体中文翻译，涵盖 Stay With Me/Bridge 同伴设置、Zombita 近战武器、可见物品存储、DIY 装备、Vanilla Foods Expanded、Layer by Layer 等，并持续修正旧译文的格式与措辞。1.1.5 统一中文标点与括号，修正商人交易的买卖方向，并补全水管与制箭设置说明。建议排序在所有模组与汉化包之后。
 author=DSH
 versionMin=42.21
 versionMax=42.99
-modversion=1.1.4
+modversion=1.1.5
 zomboidversion=42
 poster=poster.png
 icon=icon.png
